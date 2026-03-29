@@ -2,7 +2,45 @@
   "hash": "e3ed75d0",
   "configHash": "c5d7f503",
   "lockfileHash": "c76d3981",
-  "browserHash": "a0714d08",
-  "optimized": {},
-  "chunks": {}
+  "browserHash": "aaa2f376",
+  "optimized": {
+    "vue": {
+      "src": "../../node_modules/vue/dist/vue.runtime.esm-bundler.js",
+      "file": "vue.js",
+      "fileHash": "22333943",
+      "needsInterop": false
+    },
+    "@inertiajs/vue3": {
+      "src": "../../node_modules/@inertiajs/vue3/dist/index.js",
+      "file": "@inertiajs_vue3.js",
+      "fileHash": "19eb7d44",
+      "needsInterop": false
+    },
+    "laravel-vite-plugin/inertia-helpers": {
+      "src": "../../node_modules/laravel-vite-plugin/inertia-helpers/index.js",
+      "file": "laravel-vite-plugin_inertia-helpers.js",
+      "fileHash": "c1fec54d",
+      "needsInterop": false
+    },
+    "@inertiajs/progress": {
+      "src": "../../node_modules/@inertiajs/progress/dist/index.js",
+      "file": "@inertiajs_progress.js",
+      "fileHash": "1fcaa5ee",
+      "needsInterop": true
+    },
+    "axios": {
+      "src": "../../node_modules/axios/index.js",
+      "file": "axios.js",
+      "fileHash": "572c4342",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-L4A2WBXT": {
+      "file": "chunk-L4A2WBXT.js"
+    },
+    "chunk-HKJ2B2AA": {
+      "file": "chunk-HKJ2B2AA.js"
+    }
+  }
 }

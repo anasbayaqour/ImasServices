@@ -1,0 +1,77 @@
+@use '../../utils' as *;
+
+/*----------------------------------------*/
+/*  5.2 Postbox css
+/*----------------------------------------*/
+
+.postbox {
+    &-item {
+        &:not(:last-child) {
+            border-bottom: 1px solid rgba(30, 30, 30, 0.08);
+            padding-bottom: 50px;
+            margin-bottom: 60px;
+        }
+
+        &:hover {
+            & .postbox-thumb {
+                & img {
+                    transform: scale(1.1);
+                }
+            }
+        }
+    }
+
+    &-thumb {
+        border-radius: 42px;
+        overflow: hidden;
+
+
+        & img {
+            border-radius: 42px;
+            transition: all .8s ease;
+        }
+    }
+
+    &-play-btn {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+
+        & a {
+            height: 80px;
+            width: 80px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            line-height: 77px;
+            text-align: center;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.30);
+            backdrop-filter: blur(5px);
+            animation: animate-pulse 3s linear infinite;
+
+            & svg {
+                margin-left: 3px;
+                display: inline-block;
+            }
+        }
+    }
+}
+
+// Postbox scroll-zoom: 20% initial view, zoom out on scroll, play btn appears near end
+.postbox-scroll-zoom {
+    .postbox-item-wrap {
+        width: 100%;
+        height: 200vh;
+    }
+
+    .postbox-item {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        height: 100vh;
+    }
+
+}

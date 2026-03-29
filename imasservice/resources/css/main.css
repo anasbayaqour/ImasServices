@@ -1,0 +1,506 @@
+:root {
+    --orisa-bg: #0f1720;
+    --orisa-bg-soft: #16222d;
+    --orisa-surface: rgba(255, 255, 255, 0.06);
+    --orisa-surface-strong: rgba(255, 255, 255, 0.1);
+    --orisa-border: rgba(255, 255, 255, 0.14);
+    --orisa-text: #f3f4f6;
+    --orisa-muted: #a9b3bf;
+    --orisa-dark: #0b1117;
+    --orisa-accent: #f0460e;
+    --orisa-accent-soft: #ff7a45;
+    --orisa-light: #f8f4ef;
+    --orisa-light-border: rgba(12, 18, 28, 0.1);
+    --orisa-shadow: 0 24px 80px rgba(0, 0, 0, 0.22);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background:
+        radial-gradient(circle at top left, rgba(240, 70, 14, 0.2), transparent 28%),
+        radial-gradient(circle at top right, rgba(255, 255, 255, 0.07), transparent 18%),
+        linear-gradient(180deg, #0b1218 0%, #101a22 48%, #f6f0e8 48%, #f6f0e8 100%);
+    color: var(--orisa-text);
+    font-family: var(--font-sans);
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.orisa-page {
+    min-height: 100vh;
+}
+
+.orisa-shell {
+    width: min(1200px, calc(100% - 32px));
+    margin: 0 auto;
+}
+
+.orisa-topbar {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    backdrop-filter: blur(20px);
+    background: rgba(11, 17, 23, 0.72);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.orisa-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 20px 0;
+}
+
+.orisa-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.orisa-brand-mark {
+    width: 16px;
+    height: 16px;
+    background: linear-gradient(135deg, var(--orisa-accent), #ff9a62);
+    transform: rotate(45deg);
+    border-radius: 3px;
+}
+
+.orisa-nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 22px;
+    color: var(--orisa-muted);
+    font-size: 0.95rem;
+}
+
+.orisa-nav-links a:hover {
+    color: #fff;
+}
+
+.orisa-nav-cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 18px;
+    border-radius: 999px;
+    background: var(--orisa-accent);
+    color: #fff;
+    font-weight: 600;
+}
+
+.orisa-hero {
+    padding: 72px 0 64px;
+}
+
+.orisa-kicker {
+    display: inline-block;
+    margin-bottom: 16px;
+    color: var(--orisa-accent-soft);
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+}
+
+.orisa-hero-grid {
+    display: grid;
+    grid-template-columns: 1.4fr 0.8fr;
+    gap: 28px;
+    align-items: end;
+}
+
+.orisa-hero-copy h1 {
+    margin: 0;
+    font-size: clamp(3rem, 7vw, 6rem);
+    line-height: 0.94;
+    letter-spacing: -0.05em;
+}
+
+.orisa-hero-copy p {
+    max-width: 640px;
+    margin: 22px 0 0;
+    color: var(--orisa-muted);
+    font-size: 1.05rem;
+    line-height: 1.7;
+}
+
+.orisa-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 32px;
+}
+
+.orisa-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 22px;
+    border-radius: 999px;
+    border: 1px solid transparent;
+    font-weight: 600;
+    transition: 0.2s ease;
+}
+
+.orisa-btn-primary {
+    background: #fff;
+    color: #0d141b;
+}
+
+.orisa-btn-secondary {
+    border-color: var(--orisa-border);
+    background: rgba(255, 255, 255, 0.02);
+    color: #fff;
+}
+
+.orisa-note-card,
+.orisa-showcase,
+.orisa-panel,
+.orisa-testimonial,
+.orisa-post {
+    border: 1px solid var(--orisa-border);
+    background: var(--orisa-surface);
+    box-shadow: var(--orisa-shadow);
+}
+
+.orisa-note-card {
+    padding: 22px;
+    border-radius: 24px;
+}
+
+.orisa-note-card strong {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+}
+
+.orisa-note-card p {
+    margin: 0;
+    color: var(--orisa-muted);
+    line-height: 1.7;
+}
+
+.orisa-stats {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 14px;
+    margin-top: 42px;
+}
+
+.orisa-stat {
+    padding: 18px 20px;
+    border: 1px solid var(--orisa-border);
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.04);
+}
+
+.orisa-stat strong {
+    display: block;
+    font-size: 1.7rem;
+    margin-bottom: 6px;
+}
+
+.orisa-stat span {
+    color: var(--orisa-muted);
+    font-size: 0.92rem;
+}
+
+.orisa-light-section {
+    color: #0d141b;
+    padding: 84px 0;
+}
+
+.orisa-section-head {
+    display: flex;
+    justify-content: space-between;
+    gap: 24px;
+    align-items: end;
+    margin-bottom: 34px;
+}
+
+.orisa-section-head h2 {
+    margin: 8px 0 0;
+    font-size: clamp(2rem, 4vw, 3.25rem);
+    line-height: 1;
+    letter-spacing: -0.04em;
+}
+
+.orisa-section-head p {
+    max-width: 420px;
+    margin: 0;
+    color: rgba(13, 20, 27, 0.68);
+    line-height: 1.7;
+}
+
+.orisa-about-grid,
+.orisa-work-grid,
+.orisa-blog-grid {
+    display: grid;
+    gap: 20px;
+}
+
+.orisa-about-grid {
+    grid-template-columns: 1.1fr 1fr 1fr;
+}
+
+.orisa-card {
+    padding: 28px;
+    border-radius: 28px;
+    background: rgba(255, 255, 255, 0.68);
+    border: 1px solid var(--orisa-light-border);
+}
+
+.orisa-card-dark {
+    background: linear-gradient(180deg, #101821, #182431);
+    color: #fff;
+}
+
+.orisa-card h3,
+.orisa-post h3,
+.orisa-panel h3,
+.orisa-showcase h3 {
+    margin: 0 0 12px;
+    font-size: 1.3rem;
+}
+
+.orisa-card p,
+.orisa-showcase p,
+.orisa-panel p,
+.orisa-post p,
+.orisa-testimonial p {
+    margin: 0;
+    line-height: 1.7;
+}
+
+.orisa-card-muted {
+    color: rgba(13, 20, 27, 0.7);
+}
+
+.orisa-services {
+    display: grid;
+    gap: 14px;
+    margin-top: 14px;
+}
+
+.orisa-service {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 18px 0;
+    border-bottom: 1px solid rgba(13, 20, 27, 0.1);
+}
+
+.orisa-service:last-child {
+    border-bottom: 0;
+    padding-bottom: 0;
+}
+
+.orisa-work-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.orisa-showcase {
+    padding: 28px;
+    border-radius: 28px;
+    overflow: hidden;
+    position: relative;
+    min-height: 280px;
+    background:
+        radial-gradient(circle at top left, rgba(240, 70, 14, 0.32), transparent 35%),
+        linear-gradient(145deg, #111923, #233141);
+}
+
+.orisa-showcase::after {
+    content: '';
+    position: absolute;
+    inset: auto -30px -40px auto;
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.orisa-showcase p {
+    color: rgba(255, 255, 255, 0.72);
+    max-width: 300px;
+}
+
+.orisa-tag-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 18px;
+}
+
+.orisa-tag {
+    display: inline-flex;
+    padding: 8px 12px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.09);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    font-size: 0.84rem;
+}
+
+.orisa-dark-section {
+    padding: 88px 0;
+}
+
+.orisa-panels {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr 1fr;
+    gap: 18px;
+}
+
+.orisa-panel {
+    padding: 28px;
+    border-radius: 28px;
+}
+
+.orisa-panel strong {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 2rem;
+}
+
+.orisa-panel p {
+    color: var(--orisa-muted);
+}
+
+.orisa-testimonials {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    margin-top: 28px;
+}
+
+.orisa-testimonial {
+    padding: 24px;
+    border-radius: 24px;
+}
+
+.orisa-testimonial footer {
+    margin-top: 18px;
+    color: var(--orisa-muted);
+    font-size: 0.92rem;
+}
+
+.orisa-blog-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.orisa-post {
+    padding: 24px;
+    border-radius: 24px;
+    background: rgba(255, 255, 255, 0.72);
+    border: 1px solid var(--orisa-light-border);
+    color: #0d141b;
+}
+
+.orisa-post time {
+    display: inline-block;
+    margin-bottom: 14px;
+    color: rgba(13, 20, 27, 0.6);
+    font-size: 0.9rem;
+}
+
+.orisa-footer {
+    padding: 56px 0 80px;
+    color: var(--orisa-muted);
+}
+
+.orisa-footer-box {
+    display: flex;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 28px;
+    border-radius: 28px;
+    border: 1px solid var(--orisa-border);
+    background: rgba(255, 255, 255, 0.03);
+}
+
+.orisa-footer-box h2 {
+    margin: 10px 0 0;
+    color: #fff;
+    font-size: clamp(2rem, 4vw, 3.4rem);
+    line-height: 0.95;
+}
+
+.orisa-footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    justify-content: flex-end;
+}
+
+@media (max-width: 1024px) {
+    .orisa-hero-grid,
+    .orisa-about-grid,
+    .orisa-panels,
+    .orisa-testimonials,
+    .orisa-blog-grid,
+    .orisa-work-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .orisa-section-head,
+    .orisa-footer-box {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .orisa-footer-links {
+        justify-content: flex-start;
+    }
+}
+
+@media (max-width: 768px) {
+    .orisa-nav {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .orisa-nav-links {
+        justify-content: flex-start;
+    }
+
+    .orisa-hero {
+        padding-top: 42px;
+    }
+
+    .orisa-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 520px) {
+    .orisa-shell {
+        width: min(100% - 20px, 1200px);
+    }
+
+    .orisa-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .orisa-card,
+    .orisa-note-card,
+    .orisa-panel,
+    .orisa-showcase,
+    .orisa-post,
+    .orisa-testimonial,
+    .orisa-footer-box {
+        border-radius: 22px;
+        padding: 20px;
+    }
+}

@@ -1,0 +1,76 @@
+@use '../../utils' as *;
+/*----------------------------------------*/
+/*  3.2 Header main
+/*----------------------------------------*/
+
+.at-header {
+    &-sidebar {
+        &-btn {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+            width: 40px;
+            height: 40px;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50px;
+
+        }
+    }
+
+    &-logo {
+        display: flex;
+        align-items: center;
+
+        a {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+        }
+    }
+
+    &-spacing {
+        padding: 20px 0;
+    }
+}
+
+.header-transparent {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 9;
+    width: 100%;
+}
+
+
+:root {
+    --basic-ease: cubic-bezier(.625, .05, 0, 1);
+}
+
+.at-title {
+    &-text {
+        & span {
+            display: inline-block;
+            text-shadow: 0 1.05em var(--at-theme-primary);
+            transition: translate .3s var(--basic-ease), text-shadow .1s .15s ease;
+        }
+    }
+
+    &-anim {
+        &:hover {
+            .at-title-text span {
+                text-shadow: 0 1.05em currentColor;
+                translate: 0 -1.05em 0;
+                transition: translate .5s calc((var(--char) - 1) * .024s) var(--basic-ease), text-shadow .175s calc((var(--char) - 1) * .024s + .225s) ease;
+            }
+        }
+
+        &-inner {
+            justify-content: flex-start;
+            align-items: flex-start;
+            display: flex;
+            overflow-y: clip;
+        }
+    }
+}

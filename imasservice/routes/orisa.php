@@ -1,0 +1,47 @@
+<?php
+
+use Illuminate\Support\Facades\Route;
+use Inertia\Inertia;
+
+Route::get('/404', fn () => Inertia::render('Orisa/404'))->name('orisa.404');
+Route::get('/about-1', fn () => Inertia::render('Orisa/About1'))->name('orisa.about.1');
+Route::get('/about-2', fn () => Inertia::render('Orisa/About2'))->name('orisa.about.2');
+Route::get('/about-3', fn () => Inertia::render('Orisa/About3'))->name('orisa.about.3');
+Route::get('/archive-1', fn () => Inertia::render('Orisa/Archive1'))->name('orisa.archive.1');
+Route::get('/archive-2', fn () => Inertia::render('Orisa/Archive2'))->name('orisa.archive.2');
+Route::get('/archive-3', fn () => Inertia::render('Orisa/Archive3'))->name('orisa.archive.3');
+Route::get('/archive-4', fn () => Inertia::render('Orisa/Archive4'))->name('orisa.archive.4');
+Route::get('/blog-details', fn () => Inertia::render('Orisa/BlogDetails'))->name('orisa.blog.details');
+Route::get('/coming-soon', fn () => Inertia::render('Orisa/ComingSoon'))->name('orisa.coming.soon');
+Route::get('/contact-1', fn () => Inertia::render('Orisa/Contact1'))->name('orisa.contact.1');
+Route::get('/contact-2', fn () => Inertia::render('Orisa/Contact2'))->name('orisa.contact.2');
+Route::get('/faqs', fn () => Inertia::render('Orisa/Faqs'))->name('orisa.faqs');
+Route::get('/index-2-dark', fn () => Inertia::render('Orisa/Index2Dark'))->name('orisa.index.2.dark');
+Route::get('/index-2', fn () => Inertia::render('Orisa/Index2'))->name('orisa.index.2');
+Route::get('/index-3-dark', fn () => Inertia::render('Orisa/Index3Dark'))->name('orisa.index.3.dark');
+Route::get('/index-3', fn () => Inertia::render('Orisa/Index3'))->name('orisa.index.3');
+Route::get('/index-4-dark', fn () => Inertia::render('Orisa/Index4Dark'))->name('orisa.index.4.dark');
+Route::get('/index-4', fn () => Inertia::render('Orisa/Index4'))->name('orisa.index.4');
+Route::get('/index-5-dark', fn () => Inertia::render('Orisa/Index5Dark'))->name('orisa.index.5.dark');
+Route::get('/index-5', fn () => Inertia::render('Orisa/Index5'))->name('orisa.index.5');
+Route::get('/index-dark', fn () => Inertia::render('Orisa/IndexDark'))->name('orisa.index.dark');
+Route::get('/', fn () => Inertia::render('Orisa/Index'))->name('orisa.index');
+Route::get('/portfolio-1', fn () => Inertia::render('Orisa/Portfolio1'))->name('orisa.portfolio.1');
+Route::get('/portfolio-2', fn () => Inertia::render('Orisa/Portfolio2'))->name('orisa.portfolio.2');
+Route::get('/portfolio-3', fn () => Inertia::render('Orisa/Portfolio3'))->name('orisa.portfolio.3');
+Route::get('/portfolio-4', fn () => Inertia::render('Orisa/Portfolio4'))->name('orisa.portfolio.4');
+Route::get('/portfolio-5', fn () => Inertia::render('Orisa/Portfolio5'))->name('orisa.portfolio.5');
+Route::get('/portfolio-6', fn () => Inertia::render('Orisa/Portfolio6'))->name('orisa.portfolio.6');
+Route::get('/portfolio-details-1', fn () => Inertia::render('Orisa/PortfolioDetails1'))->name('orisa.portfolio.details.1');
+Route::get('/portfolio-details-2', fn () => Inertia::render('Orisa/PortfolioDetails2'))->name('orisa.portfolio.details.2');
+Route::get('/pricing', fn () => Inertia::render('Orisa/Pricing'))->name('orisa.pricing');
+Route::get('/product-archive', fn () => Inertia::render('Orisa/ProductArchive'))->name('orisa.product.archive');
+Route::get('/product-cart', fn () => Inertia::render('Orisa/ProductCart'))->name('orisa.product.cart');
+Route::get('/product-checkout', fn () => Inertia::render('Orisa/ProductCheckout'))->name('orisa.product.checkout');
+Route::get('/product-details', fn () => Inertia::render('Orisa/ProductDetails'))->name('orisa.product.details');
+Route::get('/services-1', fn () => Inertia::render('Orisa/Services1'))->name('orisa.services.1');
+Route::get('/services-2', fn () => Inertia::render('Orisa/Services2'))->name('orisa.services.2');
+Route::get('/services-3', fn () => Inertia::render('Orisa/Services3'))->name('orisa.services.3');
+Route::get('/services-details', fn () => Inertia::render('Orisa/ServicesDetails'))->name('orisa.services.details');
+Route::get('/team-details', fn () => Inertia::render('Orisa/TeamDetails'))->name('orisa.team.details');
+Route::get('/team', fn () => Inertia::render('Orisa/Team'))->name('orisa.team');
